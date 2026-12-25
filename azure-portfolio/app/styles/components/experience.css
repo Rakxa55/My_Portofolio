@@ -1,0 +1,126 @@
+/* ============================================================
+   EXPERIENCE — Full-width balanced editorial timeline card
+   (Eliminates narrow orphan column & clipped date text)
+   ============================================================ */
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.34fr) minmax(0, 0.66fr);
+  gap: var(--space-8);
+  padding: var(--space-8);
+  align-items: start;
+}
+
+.experience-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-right: var(--space-6);
+  border-right: 1px solid var(--color-border);
+}
+
+.experience-period {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-secondary-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.experience-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.experience-body {
+  min-width: 0;
+}
+
+.experience-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.experience-company-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(124, 179, 250, 0.2);
+  color: var(--color-secondary);
+}
+
+.experience-body h3 {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text-strong);
+  margin-bottom: 4px;
+}
+
+.experience-role {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-secondary);
+}
+
+.detail-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+.detail-list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.detail-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  opacity: 0.75;
+}
+
+@media (max-width: 780px) {
+  .experience-card {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding: var(--space-6);
+  }
+
+  .experience-meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    padding-right: 0;
+    padding-bottom: var(--space-4);
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+}

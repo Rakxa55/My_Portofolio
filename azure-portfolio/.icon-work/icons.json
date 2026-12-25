@@ -1,0 +1,80 @@
+{
+  "package": { "name": "@gms/icons", "version": "0.1.0" },
+  "framework": "react",
+  "style": "./icon-style.json",
+  "icons": [
+    {
+      "name": "network-systems",
+      "label": "Network & Systems",
+      "group": "skills",
+      "tags": ["network", "lan", "fiber", "server", "infrastructure"],
+      "shapes": [
+        { "tone": "body", "type": "rect", "x": 3, "y": 11, "width": 18, "height": 2, "rx": 1 },
+        { "tone": "body", "type": "rect", "x": 3, "y": 15, "width": 18, "height": 2, "rx": 1 },
+        { "tone": "body", "type": "circle", "cx": 6, "cy": 8, "r": 3 },
+        { "tone": "body", "type": "circle", "cx": 12, "cy": 8, "r": 3 },
+        { "tone": "body", "type": "circle", "cx": 18, "cy": 8, "r": 3 },
+        { "tone": "detail", "type": "path", "d": "M6 5v3a1 1 0 0 1-1 1H4a1 1 0 0 1 0-2h1V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1z", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M12 5v3a1 1 0 0 1-1 1h-1a1 1 0 0 1 0-2h1V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1z", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M18 5v3a1 1 0 0 1-1 1h-1a1 1 0 0 1 0-2h1V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1z", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M6 17v3a1 1 0 0 0 1 1h1a1 1 0 0 0 0-2h-1v-3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M12 17v3a1 1 0 0 0 1 1h1a1 1 0 0 0 0-2h-1v-3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M18 17v3a1 1 0 0 0 1 1h1a1 1 0 0 0 0-2h-1v-3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z", "bar": 2 }
+      ]
+    },
+    {
+      "name": "software-data",
+      "label": "Software & Data",
+      "group": "skills",
+      "tags": ["code", "web", "api", "database", "python", "ai"],
+      "shapes": [
+        { "tone": "body", "type": "rect", "x": 3, "y": 3, "width": 18, "height": 14, "rx": 2 },
+        { "tone": "body", "type": "rect", "x": 5, "y": 5, "width": 14, "height": 10, "rx": 1.5 },
+        { "tone": "detail", "type": "path", "d": "M7 9h10M7 12h7M7 15h5", "bar": 1.8 },
+        { "tone": "detail", "type": "circle", "cx": 18, "cy": 10, "r": 2 },
+        { "tone": "detail", "type": "path", "d": "M17 10a2 2 0 0 1 0 4M18 9a2 2 0 0 0 0 2", "bar": 1.8 },
+        { "tone": "detail", "type": "rect", "x": 5, "y": 18, "width": 5, "height": 3, "rx": 0.8 },
+        { "tone": "detail", "type": "rect", "x": 11, "y": 18, "width": 5, "height": 3, "rx": 0.8 },
+        { "tone": "detail", "type": "rect", "x": 17, "y": 18, "width": 3, "height": 3, "rx": 0.5 }
+      ]
+    },
+    {
+      "name": "hardware-iot",
+      "label": "Hardware & IoT",
+      "group": "skills",
+      "tags": ["pcb", "microchip", "iot", "rfid", "repair", "soldering"],
+      "shapes": [
+        { "tone": "body", "type": "rect", "x": 4, "y": 4, "width": 16, "height": 16, "rx": 2 },
+        { "tone": "body", "type": "rect", "x": 6, "y": 6, "width": 12, "height": 12, "rx": 1.5 },
+        { "tone": "detail", "type": "rect", "x": 7, "y": 7, "width": 2, "height": 2, "rx": 0.5 },
+        { "tone": "detail", "type": "rect", "x": 15, "y": 7, "width": 2, "height": 2, "rx": 0.5 },
+        { "tone": "detail", "type": "rect", "x": 7, "y": 15, "width": 2, "height": 2, "rx": 0.5 },
+        { "tone": "detail", "type": "rect", "x": 15, "y": 15, "width": 2, "height": 2, "rx": 0.5 },
+        { "tone": "detail", "type": "path", "d": "M12 7v10M7 12h10", "bar": 1.8 },
+        { "tone": "detail", "type": "circle", "cx": 12, "cy": 12, "r": 2.5 },
+        { "tone": "detail", "type": "circle", "cx": 12, "cy": 12, "r": 1.2 },
+        { "tone": "detail", "type": "path", "d": "M5 12h-1M19.5 12h1", "bar": 2 },
+        { "tone": "detail", "type": "path", "d": "M12 6v-1M12 19.5v1", "bar": 2 }
+      ]
+    },
+    {
+      "name": "collaboration-language",
+      "label": "Collaboration & Language",
+      "group": "skills",
+      "tags": ["team", "communication", "indonesian", "english", "soft-skills"],
+      "shapes": [
+        { "tone": "body", "type": "circle", "cx": 7, "cy": 9, "r": 4.5 },
+        { "tone": "body", "type": "circle", "cx": 17, "cy": 9, "r": 4.5 },
+        { "tone": "body", "type": "path", "d": "M7 13.5c0 2 3 3.5 7 3.5s7-1.5 7-3.5", "bar": 2 },
+        { "tone": "detail", "type": "circle", "cx": 5.5, "cy": 8, "r": 1.3 },
+        { "tone": "detail", "type": "circle", "cx": 8.5, "cy": 8, "r": 1.3 },
+        { "tone": "detail", "type": "circle", "cx": 15.5, "cy": 8, "r": 1.3 },
+        { "tone": "detail", "type": "circle", "cx": 18.5, "cy": 8, "r": 1.3 },
+        { "tone": "detail", "type": "path", "d": "M7 11c0-1 1.5-1.8 3-1.8s3 .8 3 1.8", "bar": 1.8 },
+        { "tone": "detail", "type": "path", "d": "M15 11c0-1 1.5-1.8 3-1.8s3 .8 3 1.8", "bar": 1.8 },
+        { "tone": "detail", "type": "rect", "x": 10.5, "y": 16, "width": 3, "height": 3, "rx": 0.8 },
+        { "tone": "detail", "type": "path", "d": "M10.5 17.5h3M12 16v3", "bar": 1.8 }
+      ]
+    }
+  ]
+}

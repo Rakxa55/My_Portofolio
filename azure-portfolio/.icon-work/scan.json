@@ -1,0 +1,405 @@
+{
+  "root": "C:\\Users\\Hi\\OneDrive\\Dokumen\\VsCode\\gms_portofolio_V.01\\azure-portfolio",
+  "tokens": {
+    "color": [
+      {
+        "name": "--color-bg",
+        "value": "#060d1b",
+        "source": "app\\styles\\tokens.css:8",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-surface",
+        "value": "#0b162b",
+        "source": "app\\styles\\tokens.css:9",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-surface-elevated",
+        "value": "#132242",
+        "source": "app\\styles\\tokens.css:10",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-border",
+        "value": "rgba(148, 163, 184, 0.14)",
+        "source": "app\\styles\\tokens.css:11",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-border-strong",
+        "value": "rgba(148, 163, 184, 0.28)",
+        "source": "app\\styles\\tokens.css:12",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-primary",
+        "value": "#3b82f6",
+        "source": "app\\styles\\tokens.css:15",
+        "scope": ":root",
+        "role": "brand"
+      },
+      {
+        "name": "--color-primary-hover",
+        "value": "#2563eb",
+        "source": "app\\styles\\tokens.css:16",
+        "scope": ":root",
+        "role": "brand"
+      },
+      {
+        "name": "--color-primary-glow",
+        "value": "rgba(59, 130, 246, 0.35)",
+        "source": "app\\styles\\tokens.css:17",
+        "scope": ":root",
+        "role": "brand"
+      },
+      {
+        "name": "--color-secondary",
+        "value": "#60a5fa",
+        "source": "app\\styles\\tokens.css:18",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-cyan",
+        "value": "#22d3ee",
+        "source": "app\\styles\\tokens.css:19",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-emerald",
+        "value": "#34d399",
+        "source": "app\\styles\\tokens.css:20",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-violet",
+        "value": "#7c3aed",
+        "source": "app\\styles\\tokens.css:21",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-amber",
+        "value": "#ffbd2e",
+        "source": "app\\styles\\tokens.css:22",
+        "scope": ":root",
+        "role": "warning"
+      },
+      {
+        "name": "--color-red",
+        "value": "#ff5f57",
+        "source": "app\\styles\\tokens.css:23",
+        "scope": ":root",
+        "role": "danger"
+      },
+      {
+        "name": "--color-green",
+        "value": "#28c840",
+        "source": "app\\styles\\tokens.css:24",
+        "scope": ":root",
+        "role": "success"
+      },
+      {
+        "name": "--color-text",
+        "value": "#f8fafc",
+        "source": "app\\styles\\tokens.css:27",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-text-muted",
+        "value": "#94a3b8",
+        "source": "app\\styles\\tokens.css:28",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-text-dim",
+        "value": "#64748b",
+        "source": "app\\styles\\tokens.css:29",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-success",
+        "value": "#22c55e",
+        "source": "app\\styles\\tokens.css:32",
+        "scope": ":root",
+        "role": "success"
+      },
+      {
+        "name": "--color-warning",
+        "value": "#f59e0b",
+        "source": "app\\styles\\tokens.css:33",
+        "scope": ":root",
+        "role": "warning"
+      },
+      {
+        "name": "--color-error",
+        "value": "#ef4444",
+        "source": "app\\styles\\tokens.css:34",
+        "scope": ":root",
+        "role": "danger"
+      },
+      {
+        "name": "--color-info",
+        "value": "#3b82f6",
+        "source": "app\\styles\\tokens.css:35",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--gradient-primary",
+        "value": "linear-gradient(120deg, #60a5fa, #3b82f6, #22d3ee)",
+        "source": "app\\styles\\tokens.css:38",
+        "scope": ":root",
+        "role": "brand"
+      },
+      {
+        "name": "--gradient-surface",
+        "value": "linear-gradient(145deg, rgba(19, 35, 62, 0.65), rgba(8, 18, 36, 0.6))",
+        "source": "app\\styles\\tokens.css:39",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--gradient-contact",
+        "value": "linear-gradient(135deg, rgba(37, 99, 235, 0.14), rgba(11, 22, 43, 0.7))",
+        "source": "app\\styles\\tokens.css:40",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--gradient-hero-glow",
+        "value": "linear-gradient(120deg, #2563eb, #3b82f6)",
+        "source": "app\\styles\\tokens.css:41",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-sm",
+        "value": "0 2px 8px rgba(0, 0, 0, 0.15)",
+        "source": "app\\styles\\tokens.css:90",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-md",
+        "value": "0 8px 24px rgba(0, 0, 0, 0.2)",
+        "source": "app\\styles\\tokens.css:91",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-lg",
+        "value": "0 16px 48px rgba(0, 0, 0, 0.25)",
+        "source": "app\\styles\\tokens.css:92",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-xl",
+        "value": "0 24px 64px rgba(0, 0, 0, 0.3)",
+        "source": "app\\styles\\tokens.css:93",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-glow",
+        "value": "0 0 40px rgba(59, 130, 246, 0.15)",
+        "source": "app\\styles\\tokens.css:94",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--shadow-glow-strong",
+        "value": "0 0 80px rgba(59, 130, 246, 0.25)",
+        "source": "app\\styles\\tokens.css:95",
+        "scope": ":root",
+        "role": "other"
+      },
+      {
+        "name": "--color-border",
+        "value": "rgba(255, 255, 255, 0.3)",
+        "source": "app\\styles\\tokens.css:140",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-border-strong",
+        "value": "rgba(255, 255, 255, 0.5)",
+        "source": "app\\styles\\tokens.css:141",
+        "scope": ":root",
+        "role": "neutral"
+      },
+      {
+        "name": "--color-text-muted",
+        "value": "#cbd5e1",
+        "source": "app\\styles\\tokens.css:142",
+        "scope": ":root",
+        "role": "neutral"
+      }
+    ],
+    "radius": [
+      {
+        "name": "--radius-sm",
+        "value": "6px",
+        "source": "app\\styles\\tokens.css:82",
+        "scope": ":root",
+        "px": 6.0
+      },
+      {
+        "name": "--radius-md",
+        "value": "10px",
+        "source": "app\\styles\\tokens.css:83",
+        "scope": ":root",
+        "px": 10.0
+      },
+      {
+        "name": "--radius-lg",
+        "value": "14px",
+        "source": "app\\styles\\tokens.css:84",
+        "scope": ":root",
+        "px": 14.0
+      },
+      {
+        "name": "--radius-xl",
+        "value": "18px",
+        "source": "app\\styles\\tokens.css:85",
+        "scope": ":root",
+        "px": 18.0
+      },
+      {
+        "name": "--radius-2xl",
+        "value": "24px",
+        "source": "app\\styles\\tokens.css:86",
+        "scope": ":root",
+        "px": 24.0
+      },
+      {
+        "name": "--radius-full",
+        "value": "9999px",
+        "source": "app\\styles\\tokens.css:87",
+        "scope": ":root",
+        "px": 9999.0
+      }
+    ],
+    "border": [],
+    "font": [
+      {
+        "name": "--font-heading",
+        "value": "var(--font-space-grotesk, \"Space Grotesk\", sans-serif)",
+        "source": "app\\styles\\tokens.css:44",
+        "scope": ":root"
+      },
+      {
+        "name": "--font-body",
+        "value": "var(--font-inter, \"Inter\", sans-serif)",
+        "source": "app\\styles\\tokens.css:45",
+        "scope": ":root"
+      },
+      {
+        "name": "--font-mono",
+        "value": "var(--font-geist-mono, \"JetBrains Mono\", Consolas, monospace)",
+        "source": "app\\styles\\tokens.css:46",
+        "scope": ":root"
+      }
+    ],
+    "shadow": [],
+    "icon": []
+  },
+  "darkMode": {
+    "strategy": null,
+    "evidence": []
+  },
+  "tailwind": {
+    "version": "4.3.3",
+    "configs": [],
+    "themeBlocks": []
+  },
+  "themes": [],
+  "tokenFiles": [],
+  "iconLibraries": {
+    "Lucide": {
+      "packages": [
+        "lucide-react"
+      ],
+      "imports": 0,
+      "files": 0,
+      "rendering": "line",
+      "defaultStroke": 2
+    }
+  },
+  "iconUsage": {
+    "sizes": {},
+    "tailwindSizeClasses": {},
+    "strokeWidths": {},
+    "weights": {},
+    "topIcons": {}
+  },
+  "customSvg": {
+    "files": 5,
+    "inline": 0,
+    "fill": 5,
+    "stroke": 0,
+    "strokeWidths": {},
+    "viewBoxes": {
+      "0 0 16 16": 3,
+      "0 0 394 80": 1,
+      "0 0 1155 1000": 1
+    },
+    "currentColor": 0,
+    "hexColors": 5,
+    "examples": [
+      "public\\file.svg",
+      "public\\globe.svg",
+      "public\\next.svg",
+      "public\\vercel.svg",
+      "public\\window.svg"
+    ]
+  },
+  "fonts": [
+    {
+      "family": "Geist",
+      "source": "app\\layout.tsx (next/font)",
+      "class": "geometric"
+    },
+    {
+      "family": "Geist Mono",
+      "source": "app\\layout.tsx (next/font)",
+      "class": "monospace"
+    },
+    {
+      "family": "Inter",
+      "source": "app\\layout.tsx (next/font)",
+      "class": "neo-grotesque"
+    },
+    {
+      "family": "Space Grotesk",
+      "source": "app\\layout.tsx (next/font)",
+      "class": "neo-grotesque"
+    }
+  ],
+  "shape": {
+    "roundedClasses": {
+      "lg": 3
+    },
+    "shadowUses": 32,
+    "gradientUses": 29,
+    "borderUses": 72,
+    "typicalRadiusPx": 8
+  },
+  "packages": {},
+  "shadcn": null,
+  "gaps": [
+    "no dark mode found: ask if the icons need a dark theme"
+  ]
+}

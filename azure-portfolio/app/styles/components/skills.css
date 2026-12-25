@@ -1,0 +1,65 @@
+/* ============================================================
+   SKILLS — Balanced 2x2 grid (fixes 3+1 orphan row)
+   ============================================================ */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-7);
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+}
+
+.skill-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--space-4);
+}
+
+.skill-head-icon {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.skill-card h3 {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text-strong);
+}
+
+.skill-card p {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-6);
+  max-width: 56ch;
+}
+
+.skill-card .tags {
+  margin-top: auto;
+}
+
+@media (max-width: 760px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: var(--space-6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-card:hover {
+    transform: none;
+  }
+}

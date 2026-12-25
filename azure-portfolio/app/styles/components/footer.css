@@ -1,0 +1,59 @@
+/* ============================================================
+   FOOTER — Clean WCAG-compliant minimal footer
+   ============================================================ */
+
+footer {
+  padding: var(--space-8) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.footer-inner .logo {
+  font-size: 1.15rem;
+}
+
+.footer-copy {
+  color: var(--color-text-dim);
+  font-size: var(--text-sm);
+}
+
+.back-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.back-top:hover {
+  color: var(--color-secondary-soft);
+}
+
+.back-top svg {
+  transition: transform var(--transition-fast);
+}
+
+.back-top:hover svg {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-4);
+  }
+
+  .footer-inner .logo {
+    order: -1;
+  }
+}

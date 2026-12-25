@@ -1,0 +1,40 @@
+{
+  "candidates": [
+    {
+      "name": "emoji-2713",
+      "label": "✓",
+      "kinds": [
+        "emoji"
+      ],
+      "sources": [
+        "index.html:1712  <span>✓ Research & Planning</span>",
+        "index.html:1714  <span>✓ Design System</span>",
+        "components\\Projects.tsx:209  {task.done ? \"✓\" : \"○\"} {task.label}"
+      ],
+      "currentIcons": []
+    },
+    {
+      "name": "project",
+      "label": "Project",
+      "kinds": [
+        "route"
+      ],
+      "sources": [
+        "app\\project\\[id]\\page.tsx"
+      ],
+      "currentIcons": []
+    },
+    {
+      "name": "emoji-2637",
+      "label": "☷",
+      "kinds": [
+        "emoji"
+      ],
+      "sources": [
+        "components\\HologramProfile.tsx:772  <span>☷ DRAG TO ROTATE 360°</span>"
+      ],
+      "currentIcons": []
+    }
+  ],
+  "genericIcons": {}
+}

@@ -1,0 +1,62 @@
+{
+  "name": "@gms/icons",
+  "style": "cyber-duotone",
+  "framework": "react",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "network-systems",
+      "label": "Network & Systems",
+      "group": "skills",
+      "tags": [
+        "network",
+        "lan",
+        "fiber",
+        "server",
+        "infrastructure"
+      ],
+      "component": "NetworkSystemsIcon"
+    },
+    {
+      "name": "software-data",
+      "label": "Software & Data",
+      "group": "skills",
+      "tags": [
+        "code",
+        "web",
+        "api",
+        "database",
+        "python",
+        "ai"
+      ],
+      "component": "SoftwareDataIcon"
+    },
+    {
+      "name": "hardware-iot",
+      "label": "Hardware & IoT",
+      "group": "skills",
+      "tags": [
+        "pcb",
+        "microchip",
+        "iot",
+        "rfid",
+        "repair",
+        "soldering"
+      ],
+      "component": "HardwareIotIcon"
+    },
+    {
+      "name": "collaboration-language",
+      "label": "Collaboration & Language",
+      "group": "skills",
+      "tags": [
+        "team",
+        "communication",
+        "indonesian",
+        "english",
+        "soft-skills"
+      ],
+      "component": "CollaborationLanguageIcon"
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+/* ============================================================
+   HOLOGRAM PROFILE — Three.js holographic profile
+   ============================================================ */
+
+/* Inline hologram (in About section) */
+.hologram-inline-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.hologram-inline {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+}
+
+.hologram-inline .hologram-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hologram-inline .holo-corner {
+  width: 24px;
+  height: 24px;
+  border-width: 2px;
+}
+
+.hologram-inline .hologram-ui-overlay {
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+}
+
+.hologram-inline .hologram-ui-overlay div:first-child {
+  font-size: 10px;
+}
+
+.hologram-inline .hologram-ui-overlay div:last-child {
+  font-size: 9px;
+  gap: 8px;
+}
+
+.tech-info-inline {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  color: var(--color-text);
+}
+
+.tech-info-inline h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.4));
+  white-space: nowrap;
+}
+
+.tech-info-inline p {
+  font-size: var(--text-xs);
+  opacity: 0.8;
+  color: rgba(0, 212, 255, 0.7);
+  font-family: var(--font-mono);
+  margin: var(--space-1) 0;
+  white-space: nowrap;
+}
+
+/* Full hologram profile (dedicated section) */
+.hologram-profile {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  margin: var(--space-10) 0;
+  overflow: visible;
+}
+
+.hologram-profile > div {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hologram-profile .hologram-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hologram-profile .tech-info {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: var(--color-text);
+  pointer-events: none;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.hologram-profile h3 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.5));
+}
+
+.hologram-profile p {
+  font-size: var(--text-sm);
+  opacity: 0.8;
+  color: rgba(0, 212, 255, 0.7);
+  font-family: var(--font-mono);
+}
+
+/* Holographic corner brackets */
+.holo-corner {
+  position: absolute;
+  border: 2px solid rgba(0, 212, 255, 0.6);
+  border-radius: 0;
+  pointer-events: none;
+  z-index: 10;
+  opacity: 0.6;
+  animation: holoCornerPulse 3s ease-in-out infinite;
+}
+
+.holo-corner.top-left {
+  top: 15px;
+  left: 15px;
+  border-right: none;
+  border-bottom: none;
+  animation-delay: 0s;
+}
+
+.holo-corner.top-right {
+  top: 15px;
+  right: 15px;
+  border-left: none;
+  border-bottom: none;
+  animation-delay: 0.5s;
+}
+
+.holo-corner.bottom-left {
+  bottom: 15px;
+  left: 15px;
+  border-right: none;
+  border-top: none;
+  animation-delay: 1s;
+}
+
+.holo-corner.bottom-right {
+  bottom: 15px;
+  right: 15px;
+  border-left: none;
+  border-top: none;
+  animation-delay: 1.5s;
+}
+
+@keyframes holoCornerPulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.1);
+  }
+}
+
+/* Hologram UI Overlay (shared) */
+.hologram-ui-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 10;
+  padding: 0 10px;
+}
+
+.hologram-ui-overlay > div:first-child {
+  color: rgba(0, 212, 255, 0.8);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.hologram-ui-overlay > div:last-child {
+  display: flex;
+  gap: 15px;
+  color: rgba(124, 58, 237, 0.7);
+  font-size: 11px;
+  font-family: var(--font-mono);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hologram-profile {
+    height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hologram-profile {
+    height: 400px;
+  }
+
+  .hologram-profile .tech-info {
+    bottom: -50px;
+  }
+
+  .holo-corner {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hologram-inline-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .hologram-inline {
+    width: 160px;
+    height: 160px;
+  }
+
+  .tech-info-inline {
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .hologram-profile {
+    height: 350px;
+  }
+
+  .hologram-profile .tech-info {
+    bottom: -45px;
+  }
+
+  .hologram-inline {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hologram-inline .holo-corner {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Hologram card (in About section) */
+.hologram-card-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+.hologram-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--gradient-surface);
+  border: 1px solid var(--color-border);
+}
+
+.hologram-card .hologram-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hologram-card .holo-corner {
+  width: 28px;
+  height: 28px;
+  border-width: 2px;
+}
+
+.hologram-card .hologram-ui-overlay {
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+}
+
+.hologram-card .hologram-ui-overlay > div:first-child {
+  font-size: 11px;
+}
+
+.hologram-card .hologram-ui-overlay > div:last-child {
+  font-size: 10px;
+  gap: 10px;
+}
+
+/* Hologram inline (compact version) */
+.hologram-inline-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.hologram-inline {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+}
+
+.hologram-inline .hologram-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hologram-inline .holo-corner {
+  width: 24px;
+  height: 24px;
+  border-width: 2px;
+}
+
+.hologram-inline .hologram-ui-overlay {
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+}
+
+.hologram-inline .hologram-ui-overlay div:first-child {
+  font-size: 10px;
+}
+
+.hologram-inline .hologram-ui-overlay div:last-child {
+  font-size: 9px;
+  gap: 8px;
+}
+
+.tech-info-inline {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  color: var(--color-text);
+}
+
+.tech-info-inline h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.4));
+  white-space: nowrap;
+}
+
+.tech-info-inline p {
+  font-size: var(--text-xs);
+  opacity: 0.8;
+  color: rgba(0, 212, 255, 0.7);
+  font-family: var(--font-mono);
+  margin: var(--space-1) 0;
+  white-space: nowrap;
+}
+
+/* Full hologram profile (dedicated section) */
+.hologram-profile {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  margin: var(--space-10) 0;
+  overflow: visible;
+}
+
+.hologram-profile > div {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hologram-profile .hologram-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hologram-profile .tech-info {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: var(--color-text);
+  pointer-events: none;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.hologram-profile h3 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.5));
+}
+
+.hologram-profile p {
+  font-size: var(--text-sm);
+  opacity: 0.8;
+  color: rgba(0, 212, 255, 0.7);
+  font-family: var(--font-mono);
+}
+
+/* Holographic corner brackets */
+.holo-corner {
+  position: absolute;
+  border: 2px solid rgba(0, 212, 255, 0.6);
+  border-radius: 0;
+  pointer-events: none;
+  z-index: 10;
+  opacity: 0.6;
+  animation: holoCornerPulse 3s ease-in-out infinite;
+}
+
+.holo-corner.top-left {
+  top: 15px;
+  left: 15px;
+  border-right: none;
+  border-bottom: none;
+  animation-delay: 0s;
+}
+
+.holo-corner.top-right {
+  top: 15px;
+  right: 15px;
+  border-left: none;
+  border-bottom: none;
+  animation-delay: 0.5s;
+}
+
+.holo-corner.bottom-left {
+  bottom: 15px;
+  left: 15px;
+  border-right: none;
+  border-top: none;
+  animation-delay: 1s;
+}
+
+.holo-corner.bottom-right {
+  bottom: 15px;
+  right: 15px;
+  border-left: none;
+  border-top: none;
+  animation-delay: 1.5s;
+}
+
+@keyframes holoCornerPulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.1);
+  }
+}
+
+/* Hologram UI Overlay (shared) */
+.hologram-ui-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 10;
+  padding: 0 10px;
+}
+
+.hologram-ui-overlay > div:first-child {
+  color: rgba(0, 212, 255, 0.8);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.hologram-ui-overlay > div:last-child {
+  display: flex;
+  gap: 15px;
+  color: rgba(124, 58, 237, 0.7);
+  font-size: 11px;
+  font-family: var(--font-mono);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hologram-profile {
+    height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hologram-profile {
+    height: 400px;
+  }
+
+  .hologram-profile .tech-info {
+    bottom: -50px;
+  }
+
+  .holo-corner {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hologram-inline-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .hologram-inline {
+    width: 160px;
+    height: 160px;
+  }
+
+  .tech-info-inline {
+    text-align: left;
+  }
+
+  .hologram-card-wrapper {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hologram-profile {
+    height: 350px;
+  }
+
+  .hologram-profile .tech-info {
+    bottom: -45px;
+  }
+
+  .hologram-inline {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hologram-inline .holo-corner {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hologram-card-wrapper {
+    max-width: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holo-corner {
+    animation: none !important;
+    opacity: 0.6;
+  }
+}

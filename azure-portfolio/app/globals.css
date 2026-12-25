@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* ============================================================
+   DESIGN TOKENS — Single source of truth
+   ============================================================ */
+@import "./styles/tokens.css";
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+@import "./styles/reset.css";
+
+/* ============================================================
+   COMPONENTS
+   ============================================================ */
+@import "./styles/components/buttons.css";
+@import "./styles/components/navbar.css";
+@import "./styles/components/hero.css";
+@import "./styles/components/stats.css";
+@import "./styles/components/section-heading.css";
+@import "./styles/components/about.css";
+@import "./styles/components/experience.css";
+@import "./styles/components/projects.css";
+@import "./styles/components/skills.css";
+@import "./styles/components/contact.css";
+@import "./styles/components/footer.css";
+@import "./styles/components/modal.css";
+@import "./styles/components/mouse-glow.css";

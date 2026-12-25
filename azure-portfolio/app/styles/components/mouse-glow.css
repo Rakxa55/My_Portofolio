@@ -1,0 +1,44 @@
+/* ============================================================
+   MOUSE GLOW & AMBIENT — Subtle neutral-sapphire depth
+   ============================================================ */
+
+.mouse-glow {
+  position: fixed;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.065),
+    transparent 68%
+  );
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  border-radius: 50%;
+}
+
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Ambient architectural depth */
+.ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 540px at 82% -8%, rgba(29, 78, 216, 0.16), transparent 65%),
+    radial-gradient(700px 480px at 12% 96%, rgba(30, 64, 175, 0.1), transparent 65%);
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .mouse-glow {
+    display: none;
+  }
+}
