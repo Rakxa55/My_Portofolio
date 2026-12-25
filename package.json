@@ -1,8 +1,5 @@
 {
   "scripts": {
     "dev": "npm --prefix azure-portfolio run dev"
-  },
-  "devDependencies": {
-    "@next/swc-win32-x64-msvc": "^16.5.3"
   }
 }
