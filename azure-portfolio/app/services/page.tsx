@@ -202,14 +202,13 @@ export default function ServicesPage() {
 
                   <div className="service-footer">
                     <a
-                      href="#contact"
+                      href="/#contact"
                       className={`btn ${
                         service.popular ? "btn-primary" : "btn-outline"
                       } service-cta`}
                       onClick={(e) => {
                         e.preventDefault();
-                        const el = document.getElementById("contact");
-                        if (el) el.scrollIntoView({ behavior: "smooth" });
+                        window.location.href = "/#contact";
                       }}
                     >
                       <span>
@@ -517,12 +516,11 @@ export default function ServicesPage() {
             </p>
             <div className="cta-actions">
               <a
-                href="#contact"
+                href="/#contact"
                 className="btn btn-primary btn-lg cta-button"
                 onClick={(e) => {
                   e.preventDefault();
-                  const el = document.getElementById("contact");
-                  if (el) el.scrollIntoView({ behavior: "smooth" });
+                  window.location.href = "/#contact";
                 }}
               >
                 <span>Jadwalkan Konsultasi Gratis</span>
