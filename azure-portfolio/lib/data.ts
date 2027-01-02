@@ -36,6 +36,16 @@ export interface SkillGroup {
   tags: string[];
 }
 
+export interface ServiceItem {
+  id: string;
+  title: string;
+  description: string;
+  icon: string;
+  features: string[];
+  priceNote?: string;
+  popular?: boolean;
+}
+
 export interface FocusArea {
   id: "tkj" | "si" | "iot" | "linux";
   title: string;
@@ -255,5 +265,99 @@ export const skillGroupsData: SkillGroup[] = [
       "Bahasa Indonesia",
       "Bahasa Inggris",
     ],
+  },
+];
+
+export const servicesData: ServiceItem[] = [
+  {
+    id: "ai-chatbot",
+    title: "AI Chatbot & Virtual Assistant",
+    description:
+      "Membangun chatbot cerdas yang terintegrasi dengan website Anda — customer support 24/7, lead qualification, dan automated FAQ dengan konteks bisnis.",
+    icon: "MessageSquare",
+    features: [
+      "Integrasi LLM (OpenAI, Gemini, Anthropic)",
+      "Knowledge base custom dari dokumen Anda",
+      "Multi-channel: Web, WhatsApp, Telegram",
+      "Analytics & conversation insights",
+      "Human handoff seamless",
+    ],
+    priceNote: "Mulai dari Rp 3.500.000",
+    popular: true,
+  },
+  {
+    id: "ai-workflow",
+    title: "AI Workflow Automation",
+    description:
+      "Otomatisasi proses bisnis dengan AI — document processing, data extraction, content generation, dan decision support yang terintegrasi ke sistem existing.",
+    icon: "Zap",
+    features: [
+      "RAG (Retrieval-Augmented Generation) pipeline",
+      "Document AI: PDF, Excel, Image parsing",
+      "Custom AI agents untuk tugas spesifik",
+      "Integrasi n8n, Make, Zapier, API custom",
+      "Scheduled & event-driven automation",
+    ],
+    priceNote: "Mulai dari Rp 5.000.000",
+  },
+  {
+    id: "ai-search",
+    title: "Semantic Search & RAG Systems",
+    description:
+      "Membangun sistem pencarian cerdas yang memahami maksud user — vector search, hybrid retrieval, dan generative answers dari knowledge base internal.",
+    icon: "Search",
+    features: [
+      "Vector database (Pinecone, Weaviate, Qdrant)",
+      "Embedding models optimized untuk bahasa Indonesia",
+      "Hybrid search: keyword + semantic",
+      "Citation & source tracking",
+      "Real-time indexing pipeline",
+    ],
+    priceNote: "Mulai dari Rp 4.000.000",
+  },
+  {
+    id: "ai-content",
+    title: "AI Content & Personalization Engine",
+    description:
+      "Generasi konten otomatis dan personalisasi dinamis — product descriptions, marketing copy, email campaigns, dan recommendation engine.",
+    icon: "PenTool",
+    features: [
+      "Brand voice training & style guide",
+      "Multi-language content generation",
+      "A/B testing framework built-in",
+      "Personalization rules engine",
+      "CMS integration (WordPress, Strapi, headless)",
+    ],
+    priceNote: "Mulai dari Rp 3.000.000",
+  },
+  {
+    id: "ai-integration",
+    title: "Custom AI API Integration",
+    description:
+      "Integrasi model AI ke aplikasi/web Anda — fine-tuning, function calling, structured output, dan deployment production-ready dengan monitoring.",
+    icon: "Cpu",
+    features: [
+      "REST/GraphQL API wrapper untuk model AI",
+      "Function calling & tool use patterns",
+      "Structured output (JSON Schema, Zod)",
+      "Rate limiting, caching, cost optimization",
+      "Observability: logging, tracing, evals",
+    ],
+    priceNote: "Mulai dari Rp 4.500.000",
+  },
+  {
+    id: "ai-prototype",
+    title: "AI MVP & Prototype Cepat",
+    description:
+      "Validasi ide AI dalam minggu, bukan bulan — proof-of-concept, interactive demo, dan technical feasibility untuk stakeholder buy-in.",
+    icon: "Rocket",
+    features: [
+      "Rapid prototyping 1-2 minggu",
+      "Interactive demo deployable (Vercel, Railway)",
+      "Technical architecture document",
+      "Cost & latency estimation",
+      "Roadmap ke production",
+    ],
+    priceNote: "Mulai dari Rp 2.500.000",
   },
 ];
