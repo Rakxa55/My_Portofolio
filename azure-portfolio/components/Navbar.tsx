@@ -1,21 +1,27 @@
 "use client";
 
+"use client";
+
 import { useEffect, useState, useCallback } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const sections = [
-  { id: "home", label: "Beranda" },
-  { id: "about", label: "Profil" },
-  { id: "experience", label: "Pengalaman" },
-  { id: "projects", label: "Proyek" },
-  { id: "skills", label: "Keahlian" },
-  { id: "contact", label: "Kontak" },
+  { id: "home", label: "Beranda", href: "#home" },
+  { id: "about", label: "Profil", href: "#about" },
+  { id: "experience", label: "Pengalaman", href: "#experience" },
+  { id: "projects", label: "Proyek", href: "#projects" },
+  { id: "skills", label: "Keahlian", href: "#skills" },
+  { id: "services", label: "Layanan", href: "/services" },
+  { id: "contact", label: "Kontak", href: "#contact" },
 ] as const;
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
+  const pathname = usePathname();
 
   const handleScroll = useCallback(() => {
     setScrolled(window.scrollY > 24);
@@ -49,53 +55,79 @@ export default function Navbar() {
 
   const handleNavClick = (
     event: React.MouseEvent<HTMLAnchorElement>,
-    id: string
+    href: string
   ) => {
-    event.preventDefault();
-    setOpen(false);
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
+    if (href.startsWith("#")) {
+      event.preventDefault();
+      setOpen(false);
+      const el = document.getElementById(href.slice(1));
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+      }
+    } else {
+      setOpen(false);
     }
+  };
+
+  const isActive = (sectionId: string) => {
+    if (pathname === "/services" && sectionId === "services") return true;
+    if (pathname === "/" || pathname === "") return activeSection === sectionId;
+    return false;
   };
 
   return (
     <header className={`navbar ${scrolled ? "scrolled" : ""}`} id="navbar">
       <div className="container nav-inner">
-        <a
+        <Link
           href="#home"
           className="logo"
-          onClick={(e) => handleNavClick(e, "home")}
+          onClick={(e) => handleNavClick(e, "#home")}
         >
           GMS<span>.</span>
-        </a>
+        </Link>
 
         <nav aria-label="Navigasi utama">
           <ul
             className={`nav-links ${open ? "open" : ""}`}
             id="navLinks"
           >
-            {sections.map((section) => (
-              <li key={section.id}>
-                <a
-                  href={`#${section.id}`}
-                  className={activeSection === section.id ? "active" : ""}
-                  aria-current={
-                    activeSection === section.id ? "page" : undefined
-                  }
-                  onClick={(e) => handleNavClick(e, section.id)}
-                >
-                  {section.label}
-                </a>
-              </li>
-            ))}
+            {sections.map((section) => {
+              const isAnchor = section.href.startsWith("#");
+              const active = isActive(section.id);
+              if (isAnchor) {
+                return (
+                  <li key={section.id}>
+                    <a
+                      href={section.href}
+                      className={active ? "active" : ""}
+                      aria-current={active ? "page" : undefined}
+                      onClick={(e) => handleNavClick(e, section.href)}
+                    >
+                      {section.label}
+                    </a>
+                  </li>
+                );
+              }
+              return (
+                <li key={section.id}>
+                  <Link
+                    href={section.href}
+                    className={active ? "active" : ""}
+                    aria-current={active ? "page" : undefined}
+                    onClick={(e) => handleNavClick(e, section.href)}
+                  >
+                    {section.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
         <a
           href="#contact"
           className="nav-contact"
-          onClick={(e) => handleNavClick(e, "contact")}
+          onClick={(e) => handleNavClick(e, "#contact")}
         >
           <span>Hubungi saya</span>
           <ArrowUpRight size={15} strokeWidth={2} aria-hidden="true" />
